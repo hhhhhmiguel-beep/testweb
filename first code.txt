@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+</head>
+<body>
+
+  <h1>Hello World!</h1>
+  <p>This is my first HTML file.</p>
+
+</body>
+</html>
+Sent
+Write to
+
+<!DOCTYPE html>: Declares the document type and version of HTML. This helps the browser render the page correctly.       
+<html>...</html>: The root element that wraps all the HTML content.
+<head>...</head>: Contains meta-information about the page (not visible on the page itself).
+<style> ... </style>: Inline CSS (Cascading Style Sheets) to style elements on the page.
+h1 { color: green; }: Sets the text color of all <h1> elements to green.
+<body>...</body>: Contains the content that is visible on the page.
+<h1>Hello, World!</h1>: A level-1 heading with the text "Hello, World!".
+<button onclick="alert('Button clicked!')">Click me</button>: A clickable button that, when pressed, runs a JavaScript action.
+onclick="alert('Button clicked!')": Inline event handler. When the button is clicked, it executes alert('Button clicked!').
+alert('Button clicked!'): A JavaScript function that shows a small pop-up message saying "Button clicked!".
